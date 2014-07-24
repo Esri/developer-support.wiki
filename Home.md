@@ -5,5 +5,7 @@ If you know of resources that could benefit other analysts, please contribute!
 
 
 [[Data Resources]]
+
 [[Layer Services]]
+
 [[Geoprocessing Services]]
