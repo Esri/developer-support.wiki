@@ -11,6 +11,7 @@ Here you will find a list of key services and their unique functionality and gen
 ## Servers
 ### Esri hosted
 [Sample server 1](sampleserver1.arcgisonline.com/arcgis/rest/)
+
     * Version: 10.01
     * Good for: 
 [Sample server 2](sampleserver2.arcgisonline.com/arcgis/rest/)
