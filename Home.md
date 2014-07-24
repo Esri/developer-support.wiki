@@ -4,8 +4,8 @@ This is a one-stop shop list of SDK resources.
 If you know of resources that could benefit other analysts, please contribute!
 
 
-[[Data Resources]]
+1. [[Data Resources]]
 
-[[Layer Services]]
+2. [[Layer Services]]
 
-[[Geoprocessing Services]]
+3. [[Geoprocessing Services]]
