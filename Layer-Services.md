@@ -56,6 +56,11 @@ Here you will find a list of key services and their unique functionality and gen
 
 [Kansas State Plane] (http://sampleserver3.arcgisonline.com/ArcGIS/rest/services/Petroleum/KSFields/MapServer)
 
+### Basemaps
+
+[Esri Hosted] (http://services.arcgisonline.com/ArcGIS/rest/services)
+
+
 ###Code Snippet
 
 ```here is my code```
