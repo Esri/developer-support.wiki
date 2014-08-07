@@ -32,7 +32,7 @@ Here you will find a list of key services and their unique functionality and gen
 
 * [Sample server 1](sampleserver1.arcgisonline.com/arcgis/rest/)
   * Version: 10.01
-    * Good for: 
+  * Good for: 
 * [Sample server 2](sampleserver2.arcgisonline.com/arcgis/rest/)
   * Version: 9.31
   * Good for:
