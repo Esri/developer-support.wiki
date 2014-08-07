@@ -10,10 +10,14 @@ Here you will find a list of key services and their unique functionality and gen
 
 ### Map services
 ### Wms
+* [US](http://sampleserver1.arcgisonline.com/ArcGIS/services/Specialty/ESRI_StatesCitiesRivers_USA/MapServer/WMSServer)
+
 ### Wmts
+* [US](http://suite.opengeo.org/geoserver/gwc/service/wmts)
+
 ### Tiled services
-### Editable services
-### Spatial References 
+
+### Uncommon spatial references 
 * [NAD27] (http://sampleserver3.arcgisonline.com/ArcGIS/rest/services/Petroleum/KSFields/MapServer) Kansas Oil Fields
 
 ### Basemaps
