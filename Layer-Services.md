@@ -52,14 +52,11 @@ Here you will find a list of key services and their unique functionality and gen
   * Version: 10.2
   * Good for:
 * [Beta services](http://servicesbeta.esri.com/ArcGIS/rest/)
-
   * Version: 10.02
   * Good for:
 * [City of Redlands](http://gis.cityofredlands.org/arcgis/rest/)
-
   * Version: 1.21
   * Good for:
 * [USGS](http://services.nationalmap.gov/arcgis/rest/services)
-
   * Version: 10.2
   * Good for:
