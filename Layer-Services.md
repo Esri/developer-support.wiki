@@ -10,8 +10,14 @@ Here you will find a list of key services and their unique functionality and gen
 ### Editable services
 ### Spatial References 
 * [NAD27] (http://sampleserver3.arcgisonline.com/ArcGIS/rest/services/Petroleum/KSFields/MapServer) Kansas Oil Fields
+
 ### Basemaps
-[Esri Hosted] (http://services.arcgisonline.com/ArcGIS/rest/services)
+[Esri Hosted:] (http://services.arcgisonline.com/ArcGIS/rest/services)
+* Gray: 0-17 LOD
+* Topo: 0-19 LOD
+* Streets: 0-19 LOD
+* Imagery: 0-15 LOD
+* Ocean: 0-16 LOD
 
 # Servers
 ## Esri hosted
