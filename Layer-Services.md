@@ -3,8 +3,11 @@ Here you will find a list of key services and their unique functionality and gen
 # Unique Layer Services
 ### Editable
 * [Bloomfield Hills, MI](http://sampleserver6.arcgisonline.com/arcgis/rest/services/Military/FeatureServer)
+
 ### Attachments
+
 * [San Francisco, CA](http://sampleserver3.arcgisonline.com/ArcGIS/rest/services/SanFrancisco/311Incidents/FeatureServer/0)
+
 ### Map services
 ### Wms
 ### Wmts
