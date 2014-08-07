@@ -1,6 +1,6 @@
 Here you will find a list of key services and their unique functionality and general location.
 
-## Unique Layer Services
+# Unique Layer Services
     * Editable
     * Attachments
     * Map services
@@ -8,8 +8,8 @@ Here you will find a list of key services and their unique functionality and gen
     * Wmts
     * Tiled services
     * Editable services
-## Servers
-### Esri hosted
+# Servers
+## Esri hosted
 [Sample server 1](sampleserver1.arcgisonline.com/arcgis/rest/)
 
     * Version: 10.01
@@ -42,7 +42,7 @@ Here you will find a list of key services and their unique functionality and gen
 
     * Version: 10.02
     * Good for:
-### Other
+## Other
 [City of Redlands](http://gis.cityofredlands.org/arcgis/rest/)
 
     * Version: 1.21
@@ -52,15 +52,15 @@ Here you will find a list of key services and their unique functionality and gen
     * Version: 10.2
     * Good for:
 
-### Spatial References 
+## Spatial References 
 
-[Kansas State Plane] (http://sampleserver3.arcgisonline.com/ArcGIS/rest/services/Petroleum/KSFields/MapServer)
+[NAD27 Kansas] (http://sampleserver3.arcgisonline.com/ArcGIS/rest/services/Petroleum/KSFields/MapServer)
 
-### Basemaps
+## Basemaps
 
 [Esri Hosted] (http://services.arcgisonline.com/ArcGIS/rest/services)
 
 
-###Code Snippet
+##Code Snippet
 
 ```here is my code```

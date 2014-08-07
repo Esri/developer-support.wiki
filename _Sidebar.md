@@ -1,5 +1,5 @@
-1. [[Data Resources]]
+* [[Data Resources]]
 
-2. [[Layer Services]]
+* [[Layer Services]]
 
-3. [[Geoprocessing Services]]
+* [[Geoprocessing Services]]
