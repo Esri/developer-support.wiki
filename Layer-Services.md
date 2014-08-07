@@ -1,13 +1,16 @@
 Here you will find a list of key services and their unique functionality and general location.
 
 # Unique Layer Services
-    * Editable
-    * Attachments
-    * Map services
-    * Wms
-    * Wmts
-    * Tiled services
-    * Editable services
+## Editable
+## Attachments
+## Map services
+## Wms
+## Wmts
+## Tiled services
+## Editable services
+## Spatial References 
+* [NAD27 Kansas] (http://sampleserver3.arcgisonline.com/ArcGIS/rest/services/Petroleum/KSFields/MapServer)
+
 # Servers
 ## Esri hosted
 [Sample server 1](sampleserver1.arcgisonline.com/arcgis/rest/)
