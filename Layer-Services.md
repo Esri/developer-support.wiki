@@ -1,15 +1,17 @@
 Here you will find a list of key services and their unique functionality and general location.
 
 # Unique Layer Services
-## Editable
-## Attachments
-## Map services
-## Wms
-## Wmts
-## Tiled services
-## Editable services
-## Spatial References 
-* [NAD27 Kansas] (http://sampleserver3.arcgisonline.com/ArcGIS/rest/services/Petroleum/KSFields/MapServer)
+### Editable
+### Attachments
+### Map services
+### Wms
+### Wmts
+### Tiled services
+### Editable services
+### Spatial References 
+* [NAD27] (http://sampleserver3.arcgisonline.com/ArcGIS/rest/services/Petroleum/KSFields/MapServer) Kansas Oil Fields
+### Basemaps
+[Esri Hosted] (http://services.arcgisonline.com/ArcGIS/rest/services)
 
 # Servers
 ## Esri hosted
@@ -55,13 +57,6 @@ Here you will find a list of key services and their unique functionality and gen
     * Version: 10.2
     * Good for:
 
-## Spatial References 
-
-[NAD27 Kansas] (http://sampleserver3.arcgisonline.com/ArcGIS/rest/services/Petroleum/KSFields/MapServer)
-
-## Basemaps
-
-[Esri Hosted] (http://services.arcgisonline.com/ArcGIS/rest/services)
 
 
 ##Code Snippet
