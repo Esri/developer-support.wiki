@@ -62,9 +62,3 @@ Here you will find a list of key services and their unique functionality and gen
 
     * Version: 10.2
     * Good for:
-
-
-
-##Code Snippet
-
-```here is my code```
