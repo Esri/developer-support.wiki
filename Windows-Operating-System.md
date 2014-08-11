@@ -4,4 +4,4 @@
 * Click account policies
 * Double click password policy
 
-(Sometimes the a Network Administrator will override this feature.  In these cases local security policy will inherit the domain policy.)
+(Sometimes a Network Administrator will override this feature.  In these cases local security policy will inherit the domain policy and any changes must be made by the Network Administrator.)
