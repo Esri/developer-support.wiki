@@ -1,6 +1,6 @@
 ## Modify Windows Strong Password Requirements
 
-* Run secpol.msc to open the Local Security Policy
+* Run secpol.msc to open the Local Security Policy tool window
 * Click account policies
 * Double click password policy
 
