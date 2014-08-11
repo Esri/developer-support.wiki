@@ -1,4 +1,3 @@
-#Windows Operating System
 
 ## Modify Windows Strong Password Requirements
 
