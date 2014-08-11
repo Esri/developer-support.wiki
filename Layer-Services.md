@@ -4,6 +4,11 @@ Here you will find a list of key services and their unique functionality and gen
 ### Editable
 * [Bloomfield Hills, MI](http://sampleserver6.arcgisonline.com/arcgis/rest/services/Military/FeatureServer)
 
+###Token Based Security
+[Save the bay](https://sampleserver6.arcgisonline.com/arcgis/rest/services/SaveTheBay/FeatureServer/1)
+Username: user1
+Password: user1
+
 ### Attachments
 
 * [San Francisco, CA](http://sampleserver3.arcgisonline.com/ArcGIS/rest/services/SanFrancisco/311Incidents/FeatureServer/0)
