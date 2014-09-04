@@ -1,4 +1,6 @@
-# General
+#Server SDK
+
+## General
 * Extent Helper: http://help.arcgis.com/en/webapps/flexviewer/extenthelper/flexviewer_extenthelper.html
 * JSONLint: http://jsonlint.com/
 
@@ -8,7 +10,7 @@
 * GIS StackExchange: http://gis.stackexchange.com/
 * Old ArcGIS Forums: http://forums-old.arcgis.com/
 
-# JavaScript API
+## JavaScript API
 ### Programming for beginners:
 * W3 Schools: http://www.w3schools.com/js/default.asp
 * Mozilla Dev. Network Intro to JS: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript
@@ -21,7 +23,24 @@
 * JS Fiddle: http://jsfiddle.net
 * Chrome Developer Tools: https://developer.chrome.com/devtools
 
+## Flex API
 
-# Flex API
+## Silverlight API
 
-# Silverlight API
+## iOS
+
+## Android
+
+## WPF
+
+## Mac OS X
+
+# Desktop SDK
+
+## General
+
+## Java
+
+## .Net
+
+## Qt
