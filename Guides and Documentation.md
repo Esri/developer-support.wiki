@@ -1,9 +1,7 @@
 # General
 * Extent Helper: http://help.arcgis.com/en/webapps/flexviewer/extenthelper/flexviewer_extenthelper.html
 
-
 # JavaScript API
-
 ### Programming for beginners:
 * W3 Schools: http://www.w3schools.com/js/default.asp
 * Mozilla Dev. Network Intro to JS: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript
