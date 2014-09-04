@@ -1,4 +1,4 @@
-[[https://github.com/Esri/global-support-repository/wiki]]
+[[Home]]
 * [[Guides and Documentation]]
 * [[Layer Services]]
  * [Unique Layer Services](https://github.com/Esri/global-support-repository/wiki/Layer-Services#unique-layer-services)
