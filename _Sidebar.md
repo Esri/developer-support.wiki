@@ -4,3 +4,4 @@
  * [Servers](https://github.com/Esri/global-support-repository/wiki/Layer-Services#servers)
 * [[Geoprocessing Services]]
 * [[Data Resources]]
+* [[Windows Operating System]]
