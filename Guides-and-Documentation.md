@@ -11,7 +11,7 @@
 * Old ArcGIS Forums: http://forums-old.arcgis.com/
 
 ## JavaScript API
-### Programming for beginners
+### For beginners
 * W3 Schools: http://www.w3schools.com/js/default.asp
 * Mozilla Dev. Network Intro to JS: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript
 * Build your first application: https://developers.arcgis.com/javascript/jstutorials/intro_firstmap_amd.html
