@@ -1,6 +1,12 @@
 # General
 * Extent Helper: http://help.arcgis.com/en/webapps/flexviewer/extenthelper/flexviewer_extenthelper.html
 
+### Forums:
+* GeoNet: https://geonet.esri.com/
+* stackoverflow: http://stackoverflow.com/
+* GIS StackExchange: http://gis.stackexchange.com/
+* Old ArcGIS Forums: http://forums-old.arcgis.com/
+
 # JavaScript API
 ### Programming for beginners:
 * W3 Schools: http://www.w3schools.com/js/default.asp
@@ -13,6 +19,7 @@
 * Dojo Reference Guide: http://dojotoolkit.org/documentation
 * JS Fiddle: http://jsfiddle.net
 * Chrome Developer Tools: https://developer.chrome.com/devtools
+
 
 # Flex API
 
