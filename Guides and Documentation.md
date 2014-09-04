@@ -4,21 +4,21 @@
 * Extent Helper: http://help.arcgis.com/en/webapps/flexviewer/extenthelper/flexviewer_extenthelper.html
 * JSONLint: http://jsonlint.com/
 
-### Forums:
+## Forums
 * GeoNet: https://geonet.esri.com/
 * stackoverflow: http://stackoverflow.com/
 * GIS StackExchange: http://gis.stackexchange.com/
 * Old ArcGIS Forums: http://forums-old.arcgis.com/
 
 ## JavaScript API
-### Programming for beginners:
+### Programming for beginners
 * W3 Schools: http://www.w3schools.com/js/default.asp
 * Mozilla Dev. Network Intro to JS: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript
 * Build your first application: https://developers.arcgis.com/javascript/jstutorials/intro_firstmap_amd.html
 * Build a web map using ArcGIS.com: https://developers.arcgis.com/javascript/jstutorials/intro_agstemplate_amd.html
 * ABCs of AMD: http://blogs.esri.com/esri/arcgis/2013/10/14/the-abcs-of-amd/
 
-### General:
+### General
 * Dojo Reference Guide: http://dojotoolkit.org/documentation
 * JS Fiddle: http://jsfiddle.net
 * Chrome Developer Tools: https://developer.chrome.com/devtools
