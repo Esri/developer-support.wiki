@@ -17,6 +17,7 @@
 * Build your first application: https://developers.arcgis.com/javascript/jstutorials/intro_firstmap_amd.html
 * Build a web map using ArcGIS.com: https://developers.arcgis.com/javascript/jstutorials/intro_agstemplate_amd.html
 * ABCs of AMD: http://blogs.esri.com/esri/arcgis/2013/10/14/the-abcs-of-amd/
+* ArcGIS, Dojo, and AMD: https://developers.arcgis.com/javascript/jshelp/inside_dojo_amd.html
 
 ### General
 * Dojo Reference Guide: http://dojotoolkit.org/documentation
