@@ -6,7 +6,7 @@ AGSMapView itself does not manage when it gets deallocated. That is up to its ow
 
 **Scenario I:** Create a project with two view controllers and have a map view/AGSMapView on both of them. Create "Go to next" and "Go to previous" buttons to navigate between view controllers. Now, when you switch back and forth view controllers using these buttons, you will notice consistent increase in memory usage leading to application crash.
 
-The reason you are seeing memory increase is because each time we switch to a different view controller, you are adding the view controller to the navigation controller’s stack. This stack keeps on growing with each push, and keeps all previous view controller alive in case you want to pop back to them.
+The reason you are seeing memory increase is because each time you switch to a different view controller, you are adding the view controller to the navigation controller’s stack. This stack keeps on growing with each push, and keeps all previous view controller alive in case you want to pop back to them.
 
 **Scenario II:** If you add a navigation bar and pop back through the view controller list, you will notice that memory decrease as you navigate back.
 
@@ -34,4 +34,4 @@ Once you add the code to both the view controllers in the project, and push a fe
 
 ***
 
-_Thanks to Divesh Goyal for providing this information to the Support Services._
+_Thanks to Divesh Goyal for providing this information to Support Services._
