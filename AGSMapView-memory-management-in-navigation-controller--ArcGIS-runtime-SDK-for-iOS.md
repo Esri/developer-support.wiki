@@ -34,4 +34,4 @@ Once you add the code to both the view controllers in the project, and push a fe
 
 ***
 
-_Thanks to Divesh Goyal for providing this information to the Support Team._
+_Thanks to Divesh Goyal for providing this information to the Support Services._
