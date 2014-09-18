@@ -14,4 +14,4 @@ If you know of resources that could benefit other analysts, please contribute!
 * [[Geoprocessing Services]]
 * [[Data Resources]]
 * [[Windows Operating System]]
-* [AGSMapView memory management- ArcGIS runtime SDK for iOS](https://github.com/Esri/global-support-repository/wiki/AGSMapView-memory-management)
+ * [AGSMapView memory management- ArcGIS runtime SDK for iOS](https://github.com/Esri/global-support-repository/wiki/AGSMapView-memory-management)
