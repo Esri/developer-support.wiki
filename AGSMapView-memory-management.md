@@ -1,4 +1,4 @@
-### Does the references to AGSMapView get deallocated when we transition from one view controller to another view controller?
+### Does the instances of AGSMapView get deallocated when we transition from one view controller to another view controller?
 
 ***
 
