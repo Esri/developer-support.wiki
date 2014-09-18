@@ -6,6 +6,8 @@ If you know of resources that could benefit other analysts, please contribute!
 
 
 * [[Guides and Documentation]]
+ * [Server SDK](https://github.com/Esri/global-support-repository/wiki/Guides-and-Documentation#server-sdk)
+ * [Desktop SDK](https://github.com/Esri/global-support-repository/wiki/Guides-and-Documentation#desktop-sdk)
 * [[Layer Services]]
  * [Unique Layer Services](https://github.com/Esri/global-support-repository/wiki/Layer-Services#unique-layer-services)
  * [Servers](https://github.com/Esri/global-support-repository/wiki/Layer-Services#servers)
