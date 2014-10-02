@@ -68,6 +68,7 @@
 
 ## iOS
 * Fiddler – Capture iOS Traffic: http://docs.telerik.com/fiddler/configure-fiddler/tasks/configureforios
+* AGSMapView memory management: https://github.com/Esri/global-support-repository/wiki/AGSMapView-memory-management
 
 ## Android
 
