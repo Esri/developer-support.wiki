@@ -33,6 +33,7 @@
 * Modern Dojo: http://dojotoolkit.org/documentation/tutorials/1.9/modern_dojo/
 * AMD blog: http://www.sitepen.com/blog/2012/06/25/amd-the-definitive-source/
 * Swingley: http://swingley.github.io/arg/
+* Event handling: http://blogs.esri.com/esri/supportcenter/2014/09/29/javascript-events-advocating-for-on-style-event-programming/
 
 
 ### Debugging
