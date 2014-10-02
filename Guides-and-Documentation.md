@@ -62,7 +62,7 @@
 ## Silverlight API
 
 ## iOS
-Fiddler – Capture iOS Traffic: http://docs.telerik.com/fiddler/configure-fiddler/tasks/configureforios
+* Fiddler – Capture iOS Traffic: http://docs.telerik.com/fiddler/configure-fiddler/tasks/configureforios
 
 ## Android
 
