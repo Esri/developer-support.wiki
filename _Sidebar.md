@@ -1,5 +1,6 @@
 [[Home]]
 * [[Guides and Documentation]]
+ * [Forums](https://github.com/Esri/global-support-repository/wiki/Guides-and-Documentation#forums)
  * [Server SDK](https://github.com/Esri/global-support-repository/wiki/Guides-and-Documentation#server-sdk)
  * [Desktop SDK](https://github.com/Esri/global-support-repository/wiki/Guides-and-Documentation#desktop-sdk)
 * [[Layer Services]]
