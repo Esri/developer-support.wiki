@@ -1,3 +1,12 @@
+# Forums
+
+* GeoNet: https://geonet.esri.com/
+* stackoverflow: http://stackoverflow.com/
+* GIS StackExchange: http://gis.stackexchange.com/
+* Old ArcGIS Forums: http://forums-old.arcgis.com/
+
+
+
 #Server SDK
 
 ## General
@@ -14,11 +23,6 @@
 * Forum - ArcGIS Web APIs: http://gis.stackexchange.com/questions/6763/arcgis-web-apis-what-are-the-differences
 
 
-## Forums
-* GeoNet: https://geonet.esri.com/
-* stackoverflow: http://stackoverflow.com/
-* GIS StackExchange: http://gis.stackexchange.com/
-* Old ArcGIS Forums: http://forums-old.arcgis.com/
 
 ## JavaScript API
 ### For beginners
