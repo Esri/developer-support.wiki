@@ -1,4 +1,3 @@
-## General
 * Extent Helper: http://help.arcgis.com/en/webapps/flexviewer/extenthelper/flexviewer_extenthelper.html
 * JSONLint: http://jsonlint.com/
 * Esri Downloads: http://www.esri.com/apps/products/download/index.cfm
@@ -13,20 +12,23 @@
 
 
 
-## JavaScript API
+# JavaScript API
 ### For beginners
 * W3 Schools: http://www.w3schools.com/js/default.asp
 * Mozilla Dev. Network Intro to JS: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript
 * Build your first application: https://developers.arcgis.com/javascript/jstutorials/intro_firstmap_amd.html
 * Build a web map using ArcGIS.com: https://developers.arcgis.com/javascript/jstutorials/intro_agstemplate_amd.html
 
-### AMD Style
+
+### Dojo and AMD Style
 * ABCs of AMD: http://blogs.esri.com/esri/arcgis/2013/10/14/the-abcs-of-amd/
 * ArcGIS, Dojo, and AMD: https://developers.arcgis.com/javascript/jshelp/inside_dojo_amd.html
 * Modern Dojo: http://dojotoolkit.org/documentation/tutorials/1.9/modern_dojo/
 * AMD blog: http://www.sitepen.com/blog/2012/06/25/amd-the-definitive-source/
 * Swingley: http://swingley.github.io/arg/
 * Event handling: http://blogs.esri.com/esri/supportcenter/2014/09/29/javascript-events-advocating-for-on-style-event-programming/
+* Dojo Reference Guide: http://dojotoolkit.org/documentation
+* JS Fiddle: http://jsfiddle.net
 
 
 ### Debugging
@@ -35,32 +37,30 @@
 * Chrome Developer Tools: https://developer.chrome.com/devtools
 
 
-### General
-* Dojo Reference Guide: http://dojotoolkit.org/documentation
-* JS Fiddle: http://jsfiddle.net
 
 
-## WebApp Builder
+
+# WebApp Builder
 * Forums: https://geonet.esri.com/groups/web-appbuilder
 * Beta: http://beta.esri.com/community/index.cfm?event=Community.dspLogin
 
 
-## Esri Leaflet
+# Esri Leaflet
 * Leaflet API: http://leafletjs.com/index.html
 * Esri Leaflet plugin: https://github.com/Esri/esri-leaflet
 * Esri Leaflet samples: http://patrickarlt.github.io/esri-leaflet/examples/
 
 
-## Flex API
+# Flex API
 
-## Silverlight API
+# Silverlight API
 
-## iOS
+# iOS
 * Fiddler – Capture iOS Traffic: http://docs.telerik.com/fiddler/configure-fiddler/tasks/configureforios
 * AGSMapView memory management: https://github.com/Esri/global-support-repository/wiki/AGSMapView-memory-management
 
-## Android
+# Android
 
-## WPF
+# WPF
 
-## Mac OS X
+# Mac OS X
