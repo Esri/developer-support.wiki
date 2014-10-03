@@ -6,12 +6,10 @@ If you know of resources that could benefit other analysts, please contribute!
 
 [[Home]]
 * [[Guides and Documentation]]
- * [Forums](https://github.com/Esri/global-support-repository/wiki/Guides-and-Documentation#forums)
- * [Server SDK](https://github.com/Esri/global-support-repository/wiki/Guides-and-Documentation#server-sdk)
- * [Desktop SDK](https://github.com/Esri/global-support-repository/wiki/Guides-and-Documentation#desktop-sdk)
+ * [[Forums]](https://github.com/Esri/global-support-repository/wiki/Forums)
+ * [[Web and Mobile Runtime SDKs]]
+ * [[Desktop SDKs]]
 * [[Layer Services]]
- * [Unique Layer Services](https://github.com/Esri/global-support-repository/wiki/Layer-Services#unique-layer-services)
- * [Servers](https://github.com/Esri/global-support-repository/wiki/Layer-Services#servers)
 * [[Geoprocessing Services]]
 * [[Data Resources]]
 * [[Windows Operating System]]
