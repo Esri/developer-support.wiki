@@ -1,6 +1,6 @@
 Here you will find a list of key services and their unique functionality and general location.
 
-# Unique Layer Services
+# Layer Services
 ### Editable
 * [Bloomfield Hills, MI](http://sampleserver6.arcgisonline.com/arcgis/rest/services/Military/FeatureServer)
 
@@ -34,6 +34,9 @@ Here you will find a list of key services and their unique functionality and gen
 * Streets: 0-19 LOD
 * Imagery: 0-15 LOD
 * Ocean: 0-16 LOD
+
+# Geoprocessing Services
+* 
 
 # Servers
 
