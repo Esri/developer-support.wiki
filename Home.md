@@ -12,6 +12,6 @@ If you know of resources that could benefit other analysts, please contribute!
 * [[Services]]
  * [Layer Services](https://github.com/Esri/global-support-repository/wiki/Layer-Services#layer-services)
  * [Geoprocessing Services](https://github.com/Esri/global-support-repository/wiki/Layer-Services#geoprocessing-services)
- * [servers](https://github.com/Esri/global-support-repository/wiki/Layer-Services#servers)
+ * [Servers](https://github.com/Esri/global-support-repository/wiki/Layer-Services#servers)
 * [[Data Resources]]
 * [[Windows Operating System]]
