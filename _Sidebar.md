@@ -8,4 +8,4 @@
  * [Geoprocessing Services](https://github.com/Esri/global-support-repository/wiki/Layer-Services#geoprocessing-services)
  * [Servers](https://github.com/Esri/global-support-repository/wiki/Layer-Services#servers)
 * [[Data Resources]]
-* [[Windows Operating System]]em]]
+* [[Windows Operating System]]
