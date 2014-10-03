@@ -1,11 +1,11 @@
 [[Home]]
-* [[Guides and Documentation]]
- * [Forums](https://github.com/Esri/global-support-repository/wiki/Guides-and-Documentation#forums)
- * [Server SDK](https://github.com/Esri/global-support-repository/wiki/Guides-and-Documentation#server-sdk)
- * [Desktop SDK](https://github.com/Esri/global-support-repository/wiki/Guides-and-Documentation#desktop-sdk)
-* [[Layer Services]]
- * [Unique Layer Services](https://github.com/Esri/global-support-repository/wiki/Layer-Services#unique-layer-services)
+* Guides and Documentation
+ * [[Forums]]
+ * [[Web and Mobile Runtime SDKs]]
+ * [[Desktop SDKs]]
+* [[Services]]
+ * [Layer Services](https://github.com/Esri/global-support-repository/wiki/Layer-Services#layer-services)
+ * [Geoprocessing Services](https://github.com/Esri/global-support-repository/wiki/Layer-Services#geoprocessing-services)
  * [Servers](https://github.com/Esri/global-support-repository/wiki/Layer-Services#servers)
-* [[Geoprocessing Services]]
 * [[Data Resources]]
-* [[Windows Operating System]]
+* [[Windows Operating System]]em]]
