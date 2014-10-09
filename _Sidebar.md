@@ -9,3 +9,4 @@
  * [Servers](https://github.com/Esri/global-support-repository/wiki/Layer-Services#servers)
 * [[Data Resources]]
 * [[Windows Operating System]]
+* [[Enable IIS Directory Browsing]]
