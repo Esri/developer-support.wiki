@@ -1,7 +1,7 @@
-Welcome to the global-support-repository wiki!
+Welcome to the developer support wiki!
 
-This is a one-stop shop list of SDK resources.
-If you know of resources that could benefit other analysts, please contribute!
+This is a place to share developer support resources.
+If you have workflows, tricks, and tips that will benefit other developers, please contribute!
 
 
 [[Home]]
