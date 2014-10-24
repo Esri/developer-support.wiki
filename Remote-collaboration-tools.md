@@ -1,1 +1,1 @@
-Talky (https://talky.io/)[https://talky.io/]
+Talky [https://talky.io/](https://talky.io/)
