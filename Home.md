@@ -17,3 +17,4 @@ If you have workflows, tricks, and tips that will benefit other developers, plea
 * [[Windows Operating System]]
 * [[Enable IIS Directory Browsing]]
 * [[Creating a custom WKID]]
+* [[Python Help]]https://github.com/Esri/developer-support/wiki/Python-Help
