@@ -4,9 +4,9 @@
 * [[Web and Mobile Runtime SDKs]]
 * [[Desktop SDKs]]
 * [[Services]]
- * [Layer Services](https://github.com/Esri/global-support-repository/wiki/Layer-Services#layer-services)
- * [Geoprocessing Services](https://github.com/Esri/global-support-repository/wiki/Layer-Services#geoprocessing-services)
- * [Servers](https://github.com/Esri/global-support-repository/wiki/Layer-Services#servers)
+ * [Layer Services](https://github.com/Esri/developer-support/wiki/Services#layer-services)
+ * [Geoprocessing Services](https://github.com/Esri/developer-support/wiki/Services#geoprocessing-services)
+ * [Servers](https://github.com/Esri/developer-support/wiki/Services#servers)
 * [[Data Resources]]
 * [[Windows Operating System]]
 * [[Enable IIS Directory Browsing]]
