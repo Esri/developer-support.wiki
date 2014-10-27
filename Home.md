@@ -16,3 +16,4 @@ If you have workflows, tricks, and tips that will benefit other developers, plea
 * [[Data Resources]]
 * [[Windows Operating System]]
 * [[Enable IIS Directory Browsing]]
+* [[Creating a custom WKID]]
