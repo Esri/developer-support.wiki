@@ -58,8 +58,17 @@
 # iOS
 * Fiddler – Capture iOS Traffic: http://docs.telerik.com/fiddler/configure-fiddler/tasks/configureforios
 * AGSMapView memory management: https://github.com/Esri/global-support-repository/wiki/AGSMapView-memory-management
+* Samples: https://github.com/Esri/arcgis-runtime-samples-ios
+* Quickstart: https://github.com/Esri/quickstart-map-ios
+* Tutorials: https://github.com/Esri/arcgis-runtime-tutorials-ios
+* Geotrigger: https://github.com/Esri/geotrigger-sdk-ios
+* Driving directions: https://github.com/Esri/driving-directions-ios
+
 
 # Android
+* Quickstart template: https://github.com/Esri/maps-app-android
+* GPS Tool: https://github.com/Esri/android-gps-test-tool
+
 
 # WPF
 
