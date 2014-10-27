@@ -11,8 +11,8 @@ If you have workflows, tricks, and tips that will benefit other developers, plea
 * [[Desktop SDKs]]
 * [[Services]]
  * [Layer Services](https://github.com/Esri/developer-support/wiki/Services#layer-services)
- * [Geoprocessing Services](https://github.com/Esri/developer-support/wiki/Layer-Services#geoprocessing-services)
- * [Servers](https://github.com/Esri/developer-support/wiki/Layer-Services#servers)
+ * [Geoprocessing Services](https://github.com/Esri/developer-support/wiki/Services#geoprocessing-services)
+ * [Servers](https://github.com/Esri/developer-support/wiki/Services#servers)
 * [[Data Resources]]
 * [[Windows Operating System]]
 * [[Enable IIS Directory Browsing]]
