@@ -3,7 +3,7 @@ If you want to share content to ArcGIS Online users outside of your Organization
 ## Update Sharing and Security
 Sign-in as an Administrator.  Then click My Organization -> Edit Settings -> Sharing and Security (Both orgs should check both options)
 
-**If I enable “searching” will other people outside of my Org be able to discover my content? **
+**If I enable “searching” will other people outside of my Organization be able to discover my content?**
  
 Depends.  If a company shared their content data publicly then yes.  If shared only to the organization or group, no. Recommendation, sensitive data should not get shared publicly.  
 
