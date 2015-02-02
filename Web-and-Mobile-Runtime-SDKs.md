@@ -42,18 +42,12 @@
 
 # WebApp Builder
 * Forums: https://geonet.esri.com/groups/web-appbuilder
-* Beta: http://beta.esri.com/community/index.cfm?event=Community.dspLogin
 
 
 # Esri Leaflet
 * Leaflet API: http://leafletjs.com/index.html
 * Esri Leaflet plugin: https://github.com/Esri/esri-leaflet
 * Esri Leaflet samples: http://patrickarlt.github.io/esri-leaflet/examples/
-
-
-# Flex API
-
-# Silverlight API
 
 # iOS
 * Fiddler – Capture iOS Traffic: http://docs.telerik.com/fiddler/configure-fiddler/tasks/configureforios
@@ -68,8 +62,3 @@
 # Android
 * Quickstart template: https://github.com/Esri/maps-app-android
 * GPS Tool: https://github.com/Esri/android-gps-test-tool
-
-
-# WPF
-
-# Mac OS X
