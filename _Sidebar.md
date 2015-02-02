@@ -2,7 +2,6 @@
 
 * [[Forums]]
 * [[Web and Mobile Runtime SDKs]]
-* [[Desktop SDKs]]
 * [[Services]]
  * [Layer Services](https://github.com/Esri/developer-support/wiki/Services#layer-services)
  * [Geoprocessing Services](https://github.com/Esri/developer-support/wiki/Services#geoprocessing-services)
