@@ -1,0 +1,3 @@
+### Is there a good approach for transferring Premium Street Map data to an ArcGIS Server machine running in the Cloud?
+
+Yes, using FTP tools like ([Filezilla](https://filezilla-project.org/)) works great but takes some time. With FTP plan for around 5 hours of time.  One recommendation is to start the Street Map Premium upload at night and revisit the task in the morning.  Since Premium Street Map Data is bundled in a File Geodatabase it is packaged in the ideal format for FTP because modern clients will queue any failed file uploads.  At the end of the file transfer, if something did not upload correctly these files can be identified and uploaded individually.
