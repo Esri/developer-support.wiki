@@ -19,3 +19,4 @@ If you have workflows, tricks, and tips that will benefit other developers, plea
 * [[Creating a custom WKID]]
 * [[Python Help]]
 * [[Resources To Learn Git]]
+* [[Setting the upstream for a fork]]
