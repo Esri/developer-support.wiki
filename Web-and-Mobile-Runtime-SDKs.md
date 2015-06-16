@@ -62,3 +62,4 @@
 # Android
 * Quickstart template: https://github.com/Esri/maps-app-android
 * GPS Tool: https://github.com/Esri/android-gps-test-tool
+* Working with Fonts: https://github.com/Esri/developer-support/wiki/Working-with-Fonts
