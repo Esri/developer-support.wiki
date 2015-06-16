@@ -5,10 +5,14 @@
 We can use [Android Debug Builder (ADB) Tool](http://developer.android.com/tools/help/adb.html) that comes with Android SDK to communicate with the Android device. ADB is command line tool and is located in android_sdk/platform-tools/ path. In order to use ADB with a device connected over USB, you must [enable USB debugging](http://developer.android.com/tools/device.html).
 
 # Using fonts
-1. Open Command Prompt and go to the ADB path. Command: cd C:\path_to_android_sdk\platform-tools
-2. Start a remote shell in the device. Command: adb shell
-3. Change directory to /system/fonts. Command: cd /system/fonts
-4. View list of available fonts. Command: ls
+1. Open Command Prompt and go to the ADB path. 
+Command: cd C:\path_to_android_sdk\platform-tools
+2. Start a remote shell in the device. 
+Command: adb shell
+3. Change directory to /system/fonts. 
+Command: cd /system/fonts
+4. View list of available fonts. 
+Command: ls
 5. You can also [install new fonts](https://code.google.com/p/softkeyboard/wiki/InstallFonts).
 
 Now, you can set font family for the text using [TextSymbol class](https://developers.arcgis.com/android/api-reference/reference/com/esri/core/symbol/TextSymbol.html). E.g. TextSymbol.setFontFamily("DroidSansFallback.ttf");
