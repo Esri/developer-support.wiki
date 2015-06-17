@@ -17,5 +17,6 @@ Command: ls
 
 Now, you can set font family for the text using [TextSymbol class](https://developers.arcgis.com/android/api-reference/reference/com/esri/core/symbol/TextSymbol.html). E.g. TextSymbol.setFontFamily("DroidSansFallback.ttf");
 
+***
 
-
+_Thanks to Andrew Wang._
