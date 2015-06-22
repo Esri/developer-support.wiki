@@ -24,6 +24,7 @@ I would like to provide following steps to reference local ArcGIS runtimer SDK f
         `exclude 'META-INF/NOTICE'`
     `}`
 `}`
+
 6) Required permissions and features.
 `<manifest …..`
   `<uses-permission android:name="android.permission.INTERNET" />`
