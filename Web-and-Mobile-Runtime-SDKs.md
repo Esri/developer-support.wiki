@@ -1,4 +1,4 @@
-* Extent Helper: http://help.arcgis.com/en/webapps/flexviewer/extenthelper/flexviewer_extenthelper.html
+* [Extent Helper](http://help.arcgis.com/en/webapps/flexviewer/extenthelper/flexviewer_extenthelper.html)
 * JSONLint: http://jsonlint.com/
 * Esri Downloads: http://www.esri.com/apps/products/download/index.cfm
 * URL Decoder: http://meyerweb.com/eric/tools/dencoder/
