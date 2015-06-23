@@ -14,7 +14,7 @@ I would like to provide following steps to reference local ArcGIS runtimer SDK f
     compile fileTree(include: ['*.jar'], dir: 'libs')
     compile fileTree(include: ['**'], dir: 'jniLibs')
     compile 'com.android.support:appcompat-v7:22.2.0'
-}`
+}` <br>
 5) Gradle may complain about duplicate files in your build apk. You can exclude those files by adding the packagingOptions directive to the android closure in your app module build.gradle file:<br>
 `android {`
     `...`
@@ -23,8 +23,7 @@ I would like to provide following steps to reference local ArcGIS runtimer SDK f
         `exclude 'META-INF/LICENSE'`
         `exclude 'META-INF/NOTICE'`
     `}`
-`}`
-
+`}` <br>
 6) Required permissions and features.
 `<manifest …..`
   `<uses-permission android:name="android.permission.INTERNET" />`
