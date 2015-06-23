@@ -9,13 +9,13 @@ I would like to provide following steps to reference local ArcGIS runtimer SDK f
 3.b) From the root of your SDK download directory, copy the /libs/[platform]/folder into the jniLibs folder created in the step above. Here, platform refers to the platform architecture your device is running (armeabi, armeabi-v7a, and x86). Total folders=3.
 3.c) Copy jar files from <android-sdk)/libs/ folder to <your-project>/app/libs/ folder. Total jar files=5.
 
-4) Update dependencies of your app's module.
+4) Update dependencies of your app's module. <br>
 `dependencies {
     compile fileTree(include: ['*.jar'], dir: 'libs')
     compile fileTree(include: ['**'], dir: 'jniLibs')
     compile 'com.android.support:appcompat-v7:22.2.0'
 }`
-5) Gradle may complain about duplicate files in your build apk. You can exclude those files by adding the packagingOptions directive to the android closure in your app module build.gradle file:
+5) Gradle may complain about duplicate files in your build apk. You can exclude those files by adding the packagingOptions directive to the android closure in your app module build.gradle file:<br>
 `android {`
     `...`
     `packagingOptions {`
