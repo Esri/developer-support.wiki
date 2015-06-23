@@ -27,10 +27,10 @@ I would like to provide following steps to reference local ArcGIS runtimer SDK f
 `}` <br>
 
 
-6) Required permissions and features.
-`<manifest …..`
-  `<uses-permission android:name="android.permission.INTERNET" />`
-    `<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />`
-    `<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />`
-`….`
-`</manifest>`
+6) Required permissions and features.<br>
+`<manifest …..`<br>
+ ` <uses-permission android:name="android.permission.INTERNET" />` <br>
+ `   <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />` <br>
+    `<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />` <br>
+`….` <br>
+`</manifest>`<br>
