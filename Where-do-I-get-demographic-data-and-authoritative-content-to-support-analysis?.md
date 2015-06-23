@@ -1,4 +1,4 @@
-Esri maintain a rich collection of demographic data from reputable data providers.  Information about a large portion the demographic data that Esri maintains can be found through the Esri website here.
+Esri maintain a rich collection of demographic data from reputable data providers.  Information about a large portion the demographic data that Esri maintains can be found through this Esri website.
 http://doc.arcgis.com/en/esri-demographics/data/us-intro.htm
 
 One collection among many is authoritative geographic content of Designated Marketing Areas.  These are typically refereed to as DMAs.  DMAs are packaged with Esri demographic data.
