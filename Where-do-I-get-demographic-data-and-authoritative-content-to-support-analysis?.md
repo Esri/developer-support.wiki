@@ -8,6 +8,6 @@ Demographic data is available offline though Esri Business Analyst Desktop Basic
 
 Demographic data is available online through ArcGIS Online specifically though this REST endpoint http://demographics4.arcgis.com/arcgis/rest/services
 
-*this data can be easily viewed by adding this URL into the ArcGIS Online Map Viewer found here (http://arcgis.com)[http://arcgis.co
+*this data can be easily viewed by adding this URL into the ArcGIS Online Map Viewer found here (http://arcgis.com)[http://arcgis.com]
 
 
