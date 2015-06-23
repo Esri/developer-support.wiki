@@ -63,3 +63,4 @@
 * Quickstart template: https://github.com/Esri/maps-app-android
 * GPS Tool: https://github.com/Esri/android-gps-test-tool
 * Working with Fonts: https://github.com/Esri/developer-support/wiki/Working-with-Fonts
+* Steps to reference local ArcGIS runtime SDK for Android: https://github.com/Esri/developer-support/wiki/Steps-to-reference-local-ArcGIS-runtime-SDK-for-Android
