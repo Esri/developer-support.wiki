@@ -41,26 +41,26 @@
 
 
 # WebApp Builder
-* Forums: https://geonet.esri.com/groups/web-appbuilder
+* [Forums](https://geonet.esri.com/groups/web-appbuilder)
 
 
 # Esri Leaflet
-* Leaflet API: http://leafletjs.com/index.html
-* Esri Leaflet plugin: https://github.com/Esri/esri-leaflet
-* Esri Leaflet samples: http://patrickarlt.github.io/esri-leaflet/examples/
+* [Leaflet API](http://leafletjs.com/index.html)
+* [Esri Leaflet plugin](https://github.com/Esri/esri-leaflet)
+* [Esri Leaflet samples](http://patrickarlt.github.io/esri-leaflet/examples/)
 
 # iOS
-* Fiddler – Capture iOS Traffic: http://docs.telerik.com/fiddler/configure-fiddler/tasks/configureforios
-* AGSMapView memory management: https://github.com/Esri/global-support-repository/wiki/AGSMapView-memory-management
-* Samples: https://github.com/Esri/arcgis-runtime-samples-ios
-* Quickstart: https://github.com/Esri/quickstart-map-ios
-* Tutorials: https://github.com/Esri/arcgis-runtime-tutorials-ios
-* Geotrigger: https://github.com/Esri/geotrigger-sdk-ios
-* Driving directions: https://github.com/Esri/driving-directions-ios
+* [Fiddler – Capture iOS Traffic](http://docs.telerik.com/fiddler/configure-fiddler/tasks/configureforios)
+* [AGSMapView memory management](https://github.com/Esri/global-support-repository/wiki/AGSMapView-memory-management)
+* [Samples](https://github.com/Esri/arcgis-runtime-samples-ios)
+* [Quickstart](https://github.com/Esri/quickstart-map-ios)
+* [Tutorials](https://github.com/Esri/arcgis-runtime-tutorials-ios)
+* [Geotrigger](https://github.com/Esri/geotrigger-sdk-ios)
+* [Driving directions](https://github.com/Esri/driving-directions-ios)
 
 
 # Android
-* Quickstart template: https://github.com/Esri/maps-app-android
-* GPS Tool: https://github.com/Esri/android-gps-test-tool
-* Working with Fonts: https://github.com/Esri/developer-support/wiki/Working-with-Fonts
-* Steps to reference local ArcGIS runtime SDK for Android: https://github.com/Esri/developer-support/wiki/Steps-to-reference-local-ArcGIS-runtime-SDK-for-Android
+* [Quickstart template](https://github.com/Esri/maps-app-android)
+* [GPS Tool](https://github.com/Esri/android-gps-test-tool)
+* [Working with Fonts](https://github.com/Esri/developer-support/wiki/Working-with-Fonts)
+* [Steps to reference local ArcGIS runtime SDK for Android](https://github.com/Esri/developer-support/wiki/Steps-to-reference-local-ArcGIS-runtime-SDK-for-Android)
