@@ -5,9 +5,9 @@ I would like to provide following steps to reference local ArcGIS runtimer SDK f
 2) Create an Android project in Android Studio.
 
 3) Add native libs: <br>
-3.a) Create a /src/main/jniLibs/ folder in your app module.
-3.b) From the root of your SDK download directory, copy the /libs/[platform]/folder into the jniLibs folder created in the step above. Here, platform refers to the platform architecture your device is running (armeabi, armeabi-v7a, and x86). Total folders=3.
-3.c) Copy jar files from <android-sdk)/libs/ folder to <your-project>/app/libs/ folder. Total jar files=5.
+3.a) Create a /src/main/jniLibs/ folder in your app module. <br>
+3.b) From the root of your SDK download directory, copy the /libs/[platform]/folder into the jniLibs folder created in the step above. Here, platform refers to the platform architecture your device is running (armeabi, armeabi-v7a, and x86). Total folders=3. <br>
+3.c) Copy jar files from <android-sdk)/libs/ folder to <your-project>/app/libs/ folder. Total jar files=5. <br>
 
 4) Update dependencies of your app's module. <br>
 `dependencies { 
