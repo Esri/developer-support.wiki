@@ -19,12 +19,13 @@ This guide is consistent with the samples created for the Qt SDK also. By follow
 ```   
 - Every sample needs a transparent rectangle as the last element to have a border that is .5 width and black in color. It needs to be the last element so that it draws on top of the map, and simply adding the black border to root rectangle will not work, as the map will draw over top:
 ```
-    Rectangle {
-        anchors.fill: parent
-        color: "transparent"
-        border {
-            width: 0.5 * scaleFactor
-            color: "black"
+    App {
+        id: app
+        width: 640
+        height: 480
+        
+        Map {
+        id: map
         }
     }
 ```
