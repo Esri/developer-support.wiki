@@ -5,19 +5,8 @@ This guide is consistent with the samples created for the Qt SDK also. By follow
 
 ### Style Guide
 - When importing plugins, make sure to use the most recent version of the plugin. This will help make sure that our API works with the latest and greatest plugins from The Qt Company 
-- Every sample needs to have a clip for the outermost rectangle such that the images or text or button don't run over the edges. 
-```
-    Rectangle {
-        id: rootRectangle
-        clip: true
-        
-        Rectangle {
-            id: childRectangle
-            width: 0.5 * scaleFactor           
-        }
-    }
-```   
-- Every sample needs a transparent rectangle as the last element to have a border that is .5 width and black in color. It needs to be the last element so that it draws on top of the map, and simply adding the black border to root rectangle will not work, as the map will draw over top:
+- Generally every AppStudio sample will have a primary component of App. This defines the size of the application and also provides a hook into the app properties that you might need.
+
 ```
     App {
         id: app
