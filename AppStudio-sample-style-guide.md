@@ -37,7 +37,7 @@ This guide is consistent with the samples created for the Qt SDK also. By follow
 ```
 import ArcGIS.AppFramework 1.0
 
-property double scaleFactor: System.displayScaleFactor
+property double scaleFactor: AppFramework.displayScaleFactor
 ```
 - Items anchored on the side, top, or bottom should have margins set to 10 * scaleFactor
 - If you need a panel of 'controls', preferred anchoring is top left corner. Use a column for the controls, and anchor a background grey box to it. In order to maintain the anchoring of 10, you need ot set the anchoring of the column to 20 and then the margin of the background to -10. eg:
