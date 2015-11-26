@@ -151,7 +151,6 @@ function myFunction()
 
 - If components are not being referenced from other components or imperative code, no ID is needed
 - The id of the Map component should always be “<description>Map” e.g. mainMap, overviewMap.
-- The primary rectangle should always have id named "rootRectangle" if it is being referenced, otherwise you can just leave it blank.
 - Avoid assignment of default values to properties (ex setting magnifierOnPressAndHold to false)
 - Every component should have an id if it is referenced to do something. There are so many components that the Hungarian notation doesn't suit anymore. Please use <description><Component>.
   - titleText -
