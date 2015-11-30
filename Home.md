@@ -8,6 +8,7 @@ If you have workflows, tricks, and tips that will benefit other developers, plea
 
 * [[Forums]]
 * [[Web and Mobile Runtime SDKs]]
+ * [[AppStudio sample style guide]]
 * [[Desktop SDKs]]
 * [[Services]]
  * [Layer Services](https://github.com/Esri/developer-support/wiki/Services#layer-services)
