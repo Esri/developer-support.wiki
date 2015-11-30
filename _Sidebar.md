@@ -2,7 +2,7 @@
 
 * [[Forums]]
 * [[Web and Mobile Runtime SDKs]]
- *[[AppStudio sample style guide]]
+ * [[AppStudio sample style guide]]
 * [[Services]]
  * [Layer Services](https://github.com/Esri/developer-support/wiki/Services#layer-services)
  * [Geoprocessing Services](https://github.com/Esri/developer-support/wiki/Services#geoprocessing-services)
