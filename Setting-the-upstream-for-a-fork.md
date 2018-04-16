@@ -18,7 +18,7 @@ origin  https://github.com/nohe427/developer-support.git (push)
 ```
 
 ```bash
-$ git remote add upstream https://github.com/esri/developer-support
+$ git remote add upstream https://github.com/esri/developer-support.git
 ```
 
 ```bash
@@ -27,8 +27,8 @@ Esri    https://github.com/Esri/developer-support.git (fetch)
 Esri    https://github.com/Esri/developer-support.git (push)
 origin  https://github.com/nohe427/developer-support.git (fetch)
 origin  https://github.com/nohe427/developer-support.git (push)
-upstream        https://github.com/esri/developer-support (fetch)
-upstream        https://github.com/esri/developer-support (push)
+upstream        https://github.com/esri/developer-support.git (fetch)
+upstream        https://github.com/esri/developer-support.git (push)
 ```
 
 More information can be found at the following page:
