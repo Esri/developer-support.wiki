@@ -17,7 +17,7 @@ Here you will find a list of key services and their unique functionality and gen
 
 * [San Francisco, CA](http://sampleserver3.arcgisonline.com/ArcGIS/rest/services/SanFrancisco/311Incidents/FeatureServer/0)
 
-### Map services
+# Map services
 ### WMS
 * [US](http://sampleserver1.arcgisonline.com/ArcGIS/services/Specialty/ESRI_StatesCitiesRivers_USA/MapServer/WMSServer)
 
