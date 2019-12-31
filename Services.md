@@ -1,8 +1,12 @@
 Here you will find a list of key services and their unique functionality and general location.
 
-# Layer Services
+# Feature Services
 ### Editable
 * [Bloomfield Hills, MI](http://sampleserver6.arcgisonline.com/arcgis/rest/services/Military/FeatureServer)
+
+### Offline Editing Enabled
+* [Save the bay sync](https://sampleserver6.arcgisonline.com/arcgis/rest/services/Sync/SaveTheBaySync/FeatureServer)
+* [Wild fire sync](https://sampleserver6.arcgisonline.com/arcgis/rest/services/Sync/WildfireSync/FeatureServer)
 
 ### Token Based Security
 * [Save the bay](https://sampleserver6.arcgisonline.com/arcgis/rest/services/SaveTheBay/FeatureServer/1)
@@ -39,33 +43,27 @@ Here you will find a list of key services and their unique functionality and gen
 
 # Servers
 
-* [Sample server 1](sampleserver1.arcgisonline.com/arcgis/rest/)
+* [Sample server 1](https://sampleserver1.arcgisonline.com/ArcGIS/rest/services)
   * Version: 10.01
   * Good for: 
-* [Sample server 2](sampleserver2.arcgisonline.com/arcgis/rest/)
+* [Sample server 2](https://sampleserver2.arcgisonline.com/ArcGIS/rest/services)
   * Version: 9.31
   * Good for:
-* [Sample server 3](sampleserver3.arcgisonline.com/arcgis/rest/)
-  * Version: 10.0
+* [Sample server 3](https://sampleserver3.arcgisonline.com/ArcGIS/rest/services)
+  * Version: 10.05
   * Good for:
-* [Sample server 4](sampleserver4.arcgisonline.com/arcgis/rest/)
+* [Sample server 4](https://sampleserver4.arcgisonline.com/ArcGIS/rest/services)
   * Version: 10.02
   * Good for:
-* [Sample server 5](sampleserver5.arcgisonline.com/arcgis/rest/)
-  * Version: 10.21
+* [Sample server 5](https://sampleserver5.arcgisonline.com/arcgis/rest/)
+  * Version: 10.71
   * Good for:
 * [Sample Server 6](https://sampleserver6.arcgisonline.com/arcgis/rest/services)
   * Version: 10.71
   * Good for: Editing
-* [wildcard:6080](http://wildcard:6080/arcgis/rest/services/)
-  * Version: 10.2
-  * Good for:
-* [Beta services](http://servicesbeta.esri.com/ArcGIS/rest/)
-  * Version: 10.02
-  * Good for:
 * [City of Redlands](http://gis.cityofredlands.org/arcgis/rest/)
-  * Version: 1.21
+  * Version: 10.51
   * Good for:
 * [USGS](http://services.nationalmap.gov/arcgis/rest/services)
-  * Version: 10.2
+  * Version: 10.61
   * Good for:
